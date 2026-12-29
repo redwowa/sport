@@ -846,6 +846,18 @@ html,body{height:100%;overscroll-behavior:none}
 .tm-ctl i.r,.tm-cleg i.r{background:#30d158}.tm-ctl i.g,.tm-cleg i.g{background:#3a3a40}.tm-ctl i.w,.tm-cleg i.w{background:#636366}
 .tm-cleg{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--t-dim)}
 .tm-cleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* Titel „Спорт“ mit Puls-Hantel */
+.tm-h1.tm-brand{position:relative;font-size:38px}
+@media (max-width:380px){.tm-h1.tm-brand{font-size:35px}}
+.tm-brw{position:relative;display:inline-block;padding:0 .32em;margin-left:-.32em}
+.tm-brw svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;overflow:visible;pointer-events:none}
+.tm-brw svg path{stroke-dasharray:1;stroke-dashoffset:0;stroke-width:.14em}
+.tm-btop{position:absolute;left:.32em;top:0;z-index:3;pointer-events:none;user-select:none;-webkit-user-select:none}
+.tm-brw.play svg path{animation:tmPulse 1.3s ease-out var(--bd,0ms) both}
+.tm-brw.play .tm-btop{animation:tmBrand .6s ease-out calc(1.5s + var(--bd,0ms)) both}
+@keyframes tmPulse{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes tmBrand{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.tm-brw.play svg path,.tm-brw.play .tm-btop{animation:none}}
 
 .t3-abduktion{background-image:url(data:image/webp;base64,UklGRjwEAABXRUJQVlA4WAoAAAAQAAAAjwAAfwAAQUxQSNsBAAABkCPbliMmDxt5iCgyluA9fGzmiYgVUUrx9i1FO3ly+9BSXjA9PT1Sd5e8ImICsFXDkRYj0INhpBXoxG0U7vfB7Q7aVk+Eh+wIJdwHMXA6tj3YHdEDSqg72CvoByTUExqwO9QTTrIbqJQVQLROkiezZeGyDQsXjp0LlOK2h6M72B3a9nCzoggHbBXLsGUqA9vuCYG22SjP4DZFGQMDbguwm2hbHRGIZkUx0HaTUA59QQC0oyNIySYQjOiBcYaHUks0j5WwW+JN2pDY9lCfMJQi28dBZgBsHTgJoQw1KaYBERYjgBhTsyTJSQVAJiICzcqXRwNtncGWEmwMNMPorg2JVB+IERhtwYlNQORWhsM/KU5dyOE8rFD5xRTlhgB/5xh1ybyozC9uPVQGeNodwJm5lmZTfQAsDv7ic5mHkNc3lpeXl0vRVn0A/CP5HADeTspsDYAF8hOA18WWSoXtWgHXOWsx2Galjp8Gjs/BOcwqfeHstjeKyLYV9bnMiddOT/the3l5eWmJUziwWR0AJ37mZC5ewahtAleZ/JiBBKNGuWPPkRu2HUje5PAegHAa9T/+lcmbE5hKvsOYxAYk33F4M8fMSUegta9I3gDkpKa1+RwA2hLJPjjy/+55AFZQOCA6AgAAkBIAnQEqkACAAD6dTqJLpaSjIaV0CXiwE4lpbuF3UZCH+E6PVfTbgGBLP++REFhyZEBzXLPTOyfP30kSG7u7rtpqyuIYtbH78QPF3d0kXRn6Kr9sDGrXbHqLejCR3dzG2Euj4YlZBgtZbgz937Eeg13OdbiNNx8HzZ0/XigoyOgxD0d0xuwYNHC0M43conN53///P9PtYbu7u7u68AD+/P8LDMoNGFpdF7vejIHFUV9NgwrkgID38LVT4XyPIPbQ6DsKYFc6dSgN8gRn0md+Ocoqy2/5IF4cWvNl2sM5OPLxVrrfuFZMM76K4u7m8X3TlRzP/snd+qQhsPxEZcZhLayOEnH85C51jhmUJ4Iqp8H/S+Mm/lf5aLm5Pz6O5uF13naHTJKk35eI1ydjgX+Fvy387QBGXBwU9felAxDCzROTKI/yhLpsxnCKOhdfWqdHWrFjBC+zE+h0TT4PpPpnLQwbu9LGCYTDtc6ZloFGcJBLMzUOz0PHG4hAOggfV6Eb11VTX/8RriMuNCHzyg14xco2OwDjQgW4ssUeD6DEgzWn9FbWnsv5dBW6WPQpXZ4ZxLGt3sRPvEvS1QvZe/e34N+r76vfH9RLDClOksYtaBI7geKGQZc9wYIfDTLGJO/tcOgmOvXkW7Fm7ntFwc3afLWx9Lc46VY2Fret1X882sLrLq48GOsrVUD8k5T45/EzDcpPkv5/sRzSEItPuHECXkszHdOzG2lnCoG3PDBVrllNx+UmV8AAAAAA)}
 .t3-adduktion{background-image:url(data:image/webp;base64,UklGRjYEAABXRUJQVlA4WAoAAAAQAAAAjwAAfwAAQUxQSLwBAAABkFvbtmsnW3hP5mLIPGRkR4MClOEzRXgi73Ypv5OD6+OXsoN733v3SfecIa+ImABsVpPVnWbIoAl1NyRxC4V7fXCrg5I8E6aSifCKcmCF6rblwXRYBrzi6WBWkAdUPBNeMB2eCVWZBnpNboBF5+6azMhMbQMzNbbtC7TilocsHUyHb3koLGvCglGxDSPzNpCkTDgoiUFpBsVkbQQU3BJgmijJE2GwsKwZKCkktEMuCICSJYLulJiHwZh8FjEizcx4bC7lg+G4SEneTgGZy4x5oCa6+SSLBpwChAdvRqswOLkPGXIw1pmNwa0P3z5xZxacZqjGcHQDEMPeG5bfa5y6PoZzsEvtX9foCgT4McegWo6x7nzlZkN3gNXN5v0Bzs21mImSugPgdfEDL9s8gOv/8vfv34tHiAPAT5IPAWBt0uiPLaxfANbJpwAwA1tAknULuM+5l43YMeDIxnNJ1jPg1EajJLFrwEzLxSrGVyR2DSem4Opl1F0SSd4Yg5r3rXwx8A2jK+dYPVkhK4YY11j9MEEGALfIu4XqUZTXWH6qWMWLYZI0Q7QXf5HXL8FUt1FxHwcAyZ0kDv2/ixZWUDggVAIAADASAJ0BKpAAgAA+nUqhTKWkIyIisrmwsBOJaW7dCeQO2P/HY/RtAdvLW0/zSIps/2g/7S5TGl7V+8KSXbFkEc7nK/Uo2TwD3aF1eXkjcN7gxGSjbRaVVv/3SwZRgn/d1cq4Ao9IQGWIIKSASj7hzrhT7dHIFI/HjMEN0LHEsKxI/7827IqqDkTimAF/gJtmkxa1FyX5eku2VkAA/vnQ7rO3sy/H3kuu0ySb/rpqpezQRcCFenDBqfDXBxF6RD8KITiYY+70HKGvbbNUJykdnB6hqQY0RxD70SPNJkjJxyG9T7qczUQQUzugG/M51KAZ+5z9b1ZtUMPFKbT+6wa9/lLF+czud9vUdLJb3avozduJk/G74GvGMF05CIzoKYTNBfmeJGOAlu88aC5byNZrFDU5dXLeJ4O7Y7NjaRl0z1oP1VF5elhOr32T8C6Ca6bMjQlD5MGh4nesgBkIgln+UxsG4bgW76rLHWdH/Uu0hB+Ud/t+mAeJ4BIj0mdP/zr8FdcWmE8cIXLn4jEuV1YdcBkn3ifTYdrUHAQxVD/4Z9PbcRzoV9Akqjge7u2DR+sOxYVtn9ktug0lPE5LCko+Fwr+94bcKzkYaByhCTZ+Vfpx0wgw+UWjEfMTUZbPGyfbDK7EP+haLxNBZkwj3PoGQivysNNqGQqzXNuPnKRjnr/YE1qqxBojcLBxDZQKkQ6y1phQCF1l2GX3sF5cfzOC8qOzrGKX4kuflDfraVTzSs01YA9HfXmM6szO4KRySopAJA9x2HlFV5+kzrNrbPo8EgAAAAAA)}
@@ -10037,7 +10049,7 @@ const EXS = (function () {
   // ---------- Eigene App (GitHub Pages / Android-APK) ----------
   // Im Claude-Artefakt passiert hier nichts. Als eigene Webseite: Offline-Speicher (Service Worker), Hinweis bei neuer
   // Version. In der Android-App: Sprachansagen und „Bildschirm anlassen“ über die App, weil die WebView das nicht kann.
-  var APP_VER = "20261229-220115";
+  var APP_VER = "20261229-230809";
   (function () {
     var own = /\.github\.io$/.test(location.hostname) || !!window.AndroidApp;
     if (!own) return;
@@ -10678,7 +10690,7 @@ const EXS = (function () {
     var d = today(), b = blockInfo(d), sug = suggestion(), a = T.active, dn = sug ? doneToday(sug) : null;
     var h = header('<span class="tm-spacer"></span>', '<span>' + esc(b.label) + '</span>', flamePill());
     var sd = selDay && selDay !== d ? selDay : d;
-    h += '<div class="tm-body"><p class="tm-date">' + esc(parse(sd).toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long", year: sd.slice(0, 4) !== d.slice(0, 4) ? "numeric" : undefined })) + '</p><div class="tm-row"><h1 class="tm-h1">Спорт</h1>' + (sd !== d ? '<button class="tm-chip" data-t="day" data-d="' + d + '">Heute</button>' : '') + '</div>';
+    h += '<div class="tm-body"><p class="tm-date">' + esc(parse(sd).toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long", year: sd.slice(0, 4) !== d.slice(0, 4) ? "numeric" : undefined })) + '</p><div class="tm-row"><h1 class="tm-h1 tm-brand">' + brandMark() + '</h1>' + (sd !== d ? '<button class="tm-chip" data-t="day" data-d="' + d + '">Heute</button>' : '') + '</div>';
     h += dayStrip(d, sd);
     if (sd !== d) {
       h += cycleCard(sd) + dayCard(sd, d) + bodyCard();
@@ -11192,6 +11204,14 @@ const EXS = (function () {
     return h + '</div></div>';
   }
 
+  // Titel „Спорт“ mit Puls-Hantel: der Puls wird vor dem Wort gezeichnet, danach tritt das Wort nach vorne.
+  // Läuft jedes Mal, wenn „Heute“ geöffnet wird (App-Start oder Wechsel auf den Tab), sonst steht der Endzustand.
+  var brandLastView = null, brandStart = 0;
+  function brandMark() {
+    if (brandLastView !== "home") brandStart = Date.now();
+    var el = Date.now() - brandStart, play = el < 2200; // neu gezeichnet: an der aktuellen Stelle weiterlaufen
+    return '<span class="tm-brw' + (play ? ' play" style="--bd:-' + el + 'ms' : '') + '">Спорт<svg viewBox="0 0 200 70" preserveAspectRatio="none" aria-hidden="true"><g fill="#8e8e96"><rect x="0" y="15" width="9" height="42" rx="3.5"/><rect x="9" y="24" width="5" height="24" rx="2"/><rect x="191" y="15" width="9" height="42" rx="3.5"/><rect x="186" y="24" width="5" height="24" rx="2"/></g><path pathLength="1" d="M14 36 H83 L92 3 L104 69 L114 16 L120 36 H186" fill="none" stroke="#ff375f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="tm-btop" aria-hidden="true">Спорт</span></span>';
+  }
   function render() {
     if (T && T.cardioPending && !T.active) { cardioFlush(); saveT(); }
     if (T && T.plan) syncRunTitle();
@@ -11228,7 +11248,7 @@ const EXS = (function () {
     var sheetKey = info && LIB[info] ? "i" + info : streakOpen ? "k" : cycSheetOpen && view === "home" && cycOn() && (selDay || today()) <= today() ? "c" + (selDay || "") : sheet && sheet.kind === "pswap" ? (view === "plan" ? "p" + sheet.key : "") : sheet && sheet.kind === "opt" ? (view === "plan" ? "o" : "") : sheet && sheet.kind === "pedit" ? (view === "plan" ? "pe" + sheet.k : "") : sheet && sheet.kind === "days" ? (view === "plan" ? "dy" : "") : sheet && sheet.kind === "cardio" ? (view === "plan" ? "ca" : "") : sheet && T.active ? "s" + sheet.kind + (sheet.i == null ? "" : sheet.i) : "";
     var anim = motionOk(), dir = anim && lastNav && navKey !== lastNav ? navDir(lastNav, navKey) : 0;
     var oldBody = null, oldRect = null, oldSheet = null;
-    if (dir) { var ob = tmEl.querySelector(".tm-body"); if (ob) { oldRect = ob.getBoundingClientRect(); oldBody = ob.cloneNode(true); } }
+    if (dir) { var ob = tmEl.querySelector(".tm-body"); if (ob) { oldRect = ob.getBoundingClientRect(); oldBody = ob.cloneNode(true); Array.prototype.forEach.call(oldBody.querySelectorAll(".tm-brw.play"), function (e) { e.classList.remove("play"); }); } }
     if (anim && lastSheet && lastSheet !== sheetKey) { oldSheet = tmEl.querySelector(".tm-sheet:not(.closing)"); if (oldSheet) oldSheet.parentNode.removeChild(oldSheet); }
     // laufende Ausblendungen (alte Seite, schließendes Blatt) überleben das Neuzeichnen
     var running = anim ? Array.prototype.slice.call(tmEl.querySelectorAll(".tm-ghost, .tm-sheet.closing, .tm-acc-close")) : [];
@@ -11282,6 +11302,7 @@ const EXS = (function () {
     lastPlace = plc; soft = false;
     if (window.__navlog && (navKey !== lastNav || sheetKey !== lastSheet || dayKey !== lastDay)) window.__navlog.push([lastNav, navKey, dir, lastSheet, sheetKey, lastDay, dayKey]);
     lastNav = navKey; lastSheet = sheetKey; lastDay = dayKey; lastOpen = verlaufOpen;
+    brandLastView = view;
     navSync();
     // abgehakter Satz: Haken springt ein, der nächste Satz gleitet als ausgewählter nach, die Pausenleiste fährt hoch
     if (setAnim && anim && !dir) {
