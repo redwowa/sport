@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'de.redwowa.sport'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'de.redwowa.sport'
+        minSdk 24
+        targetSdk 34
+        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName "1." + (System.getenv('VERSION_CODE') ?: '1')
+    }
+    signingConfigs {
+        release {
+            storeFile file(System.getenv('KS_PATH') ?: 'none.p12')
+            storePassword System.getenv('KS_PASS')
+            keyAlias 'sport'
+            keyPassword System.getenv('KS_PASS')
+            storeType 'pkcs12'
+        }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+    lint { abortOnError false; checkReleaseBuilds false }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
